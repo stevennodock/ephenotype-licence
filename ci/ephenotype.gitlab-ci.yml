@@ -1,0 +1,92 @@
+# Verification d'une version sous Licence Ephenotype. Se declenche sur un tag `ephen-v…`.
+#
+# Dans le .gitlab-ci.yml du projet :
+#   include:
+#     - project: <groupe>/ephenotype-licence
+#       ref: <version>                      # epingler une version, jamais une branche
+#       file: ci/ephenotype.gitlab-ci.yml
+#   variables:
+#     EPHENOTYPE_SOURCE: "git+https://<forge>/<groupe>/ephenotype-licence@<version>"
+#
+# Le pipeline VERIFIE. Il ne signe rien et n'a besoin d'aucun secret : ne jamais y deposer la cle de
+# l'auteur. `ephen:demonstration` execute le code du projet : le confier a un runner jetable et isole.
+# Pousser les preuves avec le depot : git push <forge> refs/notes/horodatage
+
+variables:
+  EPHENOTYPE_SOURCE: ""
+
+stages: [preuves, demonstration, constat, publication]
+
+.ephen:
+  image: python:3.13                       # contient git et ssh-keygen
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^(essai-)?ephen-v/'
+  variables:
+    GIT_DEPTH: "0"                         # la trace a besoin de tout l'historique
+  before_script:
+    - test -n "$EPHENOTYPE_SOURCE" || { echo "EPHENOTYPE_SOURCE n'est pas defini"; exit 1; }
+    - pip install --quiet "$EPHENOTYPE_SOURCE"
+    - git fetch --quiet origin "+refs/notes/horodatage:refs/notes/horodatage"
+
+ephen:preuves:
+  extends: .ephen
+  stage: preuves
+  script:
+    - ephenotype verifier . "$CI_COMMIT_TAG" --rapport rapport-provisoire.md
+  artifacts:
+    when: always
+    paths: [rapport-provisoire.md]
+
+ephen:demonstration:
+  extends: .ephen
+  stage: demonstration
+  timeout: 30 minutes
+  script:
+    - ephenotype demontrer . --tag "$CI_COMMIT_TAG" --installer --json demonstration.json
+  artifacts:
+    when: always
+    paths: [demonstration.json]
+
+# Une personne lit rapport-provisoire.md, puis lance ce job. Le pipeline attend tant qu'elle ne l'a pas fait.
+ephen:constat:
+  extends: .ephen
+  stage: constat
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^(essai-)?ephen-v/'
+      when: manual
+      allow_failure: false
+  variables:
+    GIT_STRATEGY: none
+    CONSTAT: "a lu la trace, les revendications et les limites, sans se prononcer sur leur verite"
+  before_script: []
+  script:
+    - |
+      python - <<'PY'
+      import datetime, json, os
+      json.dump({"par": os.environ["GITLAB_USER_LOGIN"], "quoi": os.environ["CONSTAT"],
+                 "quand": datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%SZ")},
+                open("constat.json", "w", encoding="utf-8"))
+      PY
+  artifacts:
+    paths: [constat.json]
+
+ephen:rapport:
+  extends: .ephen
+  stage: publication
+  script:
+    - ephenotype verifier . "$CI_COMMIT_TAG" --rapport rapport.md --demonstration demonstration.json --constat constat.json
+  artifacts:
+    paths: [rapport.md]
+
+# Un tag d'essai est verifie, jamais publie.
+ephen:publication:
+  stage: publication
+  needs: ["ephen:rapport"]
+  image: registry.gitlab.com/gitlab-org/cli:latest
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^ephen-v/'
+  script:
+    - echo "Publication de $CI_COMMIT_TAG"
+  release:
+    tag_name: $CI_COMMIT_TAG
+    description: rapport.md

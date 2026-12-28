@@ -1,0 +1,51 @@
+{
+ "format": "ephen-revelation/1",
+ "racine": "93aff2dd9b29807bfdb06f541431f5cba8285665fa044d4b40f0d50dc46ba710",
+ "partielle": true,
+ "elements": [
+  {
+   "element": {
+    "nom": "revendication-1",
+    "statut": "valide",
+    "valeur": "Une phrase datee avant d etre revelee."
+   },
+   "sel": "d65c1ff14afe664537dd2e0d5978b159173c9fbf5c971b847d43d624cb237a57",
+   "chemin": [
+    [
+     "g",
+     "7b08ccc0b3bd95b1d5ff7b47f39d8f426a0f0ac115ec68f6000931cd24e456df"
+    ],
+    [
+     "g",
+     "5ad043550a9831816b6c6987a5673fdfb5e6c48d4b88b787ab9409209f7e45dc"
+    ],
+    [
+     "d",
+     "fdb0acc7bf7543e3d06eaeb8e578467ae5853022ffa6122043d5b548edc6d0a1"
+    ]
+   ]
+  },
+  {
+   "element": {
+    "nom": "cle_publique",
+    "valeur": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPdN1ErlnyvgHts1tduQ1Zg8zqcDNkQSUZpvbX8vJc1Q"
+   },
+   "sel": "be632f5bab1b5bfe09fcfcf6932afd7babd5b0f31cb7e23cfbb051035b53a4e1",
+   "chemin": [
+    [
+     "g",
+     "9a1e854380e446a5fae01067570d099abddb6511b83effba4d33ebbf45887663"
+    ],
+    [
+     "d",
+     "e33eb4b051efc90c7f4bbb8526f5fd8ba09fdf584676b4bc91359a39e7891ac6"
+    ],
+    [
+     "d",
+     "fdb0acc7bf7543e3d06eaeb8e578467ae5853022ffa6122043d5b548edc6d0a1"
+    ]
+   ]
+  }
+ ],
+ "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg903USuWfK+Ae2zW125DVmDzOpw\nM2RBJRmm9tfy8lzVAAAAAQZXBoZW4tcmV2ZWxhdGlvbgAAAAAAAAAGc2hhNTEyAAAAUwAA\nAAtzc2gtZWQyNTUxOQAAAEA3Gf1Reqi/36AqnmRgapMLDpcCRvHnF1vGNb0Pptlo03HzC5\nnayIpaViuJHIOB03fiqMz4crEcVhbxzmRGa3YP\n-----END SSH SIGNATURE-----\n"
+}

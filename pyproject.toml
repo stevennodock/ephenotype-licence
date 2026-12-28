@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ephenotype"
+version = "0.3.0"
+description = "Verificateur de la Licence Ephenotype"
+requires-python = ">=3.11"
+dependencies = ["pyyaml", "opentimestamps", "cryptography", "asn1crypto"]
+
+[project.scripts]
+ephenotype = "ephenotype.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ephenotype = ["textes/*.md", "tampons/tsa_racines/*.pem"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
