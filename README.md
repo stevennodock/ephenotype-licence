@@ -46,11 +46,13 @@ mêmes propriétés convient (annexe B).
 
 ## Statut
 
-Licence du code de ce vérificateur : **à définir par l'auteur**. En attendant, tous droits réservés sur le code.
+- **Le code** du vérificateur, le modèle GitLab et l'exemple : licence MIT (`LICENSE`).
+- **Le texte** de la Licence Éphénotype : chacun peut le copier et le distribuer sans le modifier. Un texte modifié ne peut pas en
+  porter le nom s'il réduit le Socle des libertés (article 9.3).
 
 ## English
 
 A work under the **Ephenotype Licence** travels with dated evidence of how it was made. This repository holds the licence (French
 text is authoritative, English translation provided) and a verifier that trusts neither the author nor the host. Install with
 `pip install .`, then run the commands above. It proves dates, integrity, signature and reproducibility; it does not prove that a
-work is true, safe or new. `demontrer` runs the work's own code: use a disposable container.
+work is true, safe or new. The code is under the MIT licence; the licence text may be copied and distributed verbatim. `demontrer` runs the work's own code: use a disposable container.

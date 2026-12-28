@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "ephenotype"
 version = "0.3.0"
 description = "Verificateur de la Licence Ephenotype"
+license = {text = "MIT"}
 requires-python = ">=3.11"
 dependencies = ["pyyaml", "opentimestamps", "cryptography", "asn1crypto"]
 
