@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -16 1048 294" width="1048" height="294" role="img" aria-label="Ligne du temps : le créateur travaille et date ses étapes, puis publie. Un brevet demandé ensuite par un tiers se heurte à la publication, et la trace désigne le créateur"><style>svg{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}.t{fill:#141413;font-size:14px}.s{fill:#5e5d59;font-size:13px}.g{font-weight:650}.m{text-anchor:middle}.f{stroke:#141413;stroke-width:1.8;fill:none}.fin{stroke:#d1cfc5;stroke-width:1.4;fill:none}</style><rect x="-24" y="-16" width="1048" height="294" rx="16" fill="#faf9f5"/>
+<rect x="20" y="78" width="430" height="44" rx="10" fill="#d3e2f0"/><rect x="450" y="78" width="530" height="44" rx="10" fill="#dde4d0"/>
+<g class="t m"><text x="215" y="105">Création : chaque étape est datée et signée</text><text x="640" y="105">Public : l'invention n'est plus nouvelle</text></g>
+<circle cx="450" cy="100" r="25" fill="#d97757" stroke="#faf9f5" stroke-width="4"/><path d="M441 100 l6 7 l12 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="38" class="t m g">Publication scellée</text><text x="450" y="57" class="s m">date prouvée</text>
+<circle cx="850" cy="100" r="25" fill="#3d3d3a" stroke="#faf9f5" stroke-width="4"/><path d="M842 92 l16 16 M858 92 l-16 16" stroke="#f5f4ee" stroke-width="4" stroke-linecap="round"/>
+<text x="850" y="38" class="t m g">Brevet demandé par un tiers</text><text x="850" y="57" class="s m">sur la même invention</text>
+<path d="M850 130 V166 Q850 178 838 178 H462 Q450 178 450 166 V136" fill="none" stroke="#d97757" stroke-width="5"/>
+<path d="M441 142 L450 130 L459 142Z" fill="#d97757"/>
+<rect x="470" y="198" width="360" height="50" rx="11" fill="#f4d6c9" stroke="#d97757" stroke-width="2.5"/><text x="650" y="219" class="t m g">L'éphénotype est opposé au brevet :</text><text x="650" y="237" class="t m">c'était déjà public, et voici le créateur</text>
+</svg>

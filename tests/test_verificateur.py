@@ -44,3 +44,13 @@ def test_toute_modification_se_voit(tmp_path, champ):
 def test_textes_identiques_a_ceux_du_verificateur():
     for suffixe in ("", ".en"):
         assert (RACINE / f"LICENCE-EPHENOTYPE{suffixe}.md").read_bytes().replace(b"\r\n", b"\n") == texte(langue=suffixe).read_bytes().replace(b"\r\n", b"\n")
+
+
+def test_json_pour_agent(capsys, tmp_path):
+    from ephenotype.cli import main
+    assert main(["revelation", *map(str, EXEMPLE), "--format", "json"]) == 0
+    d = json.loads(capsys.readouterr().out)
+    assert d["conforme"] and d["code"] == 0 and d["controles"] and "Ne prouve ni" in d["limite"]
+    assert main(["verifier", str(tmp_path), "absent", "--format", "json"]) == 2
+    d = json.loads(capsys.readouterr().out)
+    assert d["code"] == 2 and d["erreur"] and not d["conforme"]

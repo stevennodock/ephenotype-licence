@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -16 1048 398" width="1048" height="398" role="img" aria-label="Sans trace, une œuvre absorbée par un système fermé perd son origine. Avec la trace, l'origine reste visible et contestable"><style>svg{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}.t{fill:#f5f4ee;font-size:14px}.s{fill:#b8b5ab;font-size:13px}.g{font-weight:650}.m{text-anchor:middle}.f{stroke:#f5f4ee;stroke-width:1.8;fill:none}.fin{stroke:#4a4844;stroke-width:1.4;fill:none}</style><rect x="-24" y="-16" width="1048" height="398" rx="16" fill="#1f1e1d"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#f5f4ee"/></marker></defs>
+<text x="20" y="28" class="t g">Sans trace</text>
+<rect x="20" y="50" width="180" height="76" rx="11" fill="#28405a"/><text x="110" y="93" class="t m">Œuvre ouverte</text>
+<rect x="400" y="40" width="200" height="96" rx="11" fill="#0f0f0e"/><text x="500" y="84" class="m g" fill="#f5f4ee" font-size="14">Système fermé</text><text x="500" y="106" class="m" fill="#d1cfc5" font-size="13">origine oubliée</text>
+<rect x="800" y="50" width="180" height="76" rx="11" fill="#2b2a28" stroke="#4a4844"/><text x="890" y="84" class="t m">Résultat vendu</text><text x="890" y="104" class="s m">« sans source connue »</text>
+<g class="f" marker-end="url(#b)"><path d="M200 88 H394"/><path d="M600 88 H794"/></g><g class="s m"><text x="297" y="78">absorbée</text><text x="697" y="78">refermée</text></g>
+<path d="M20 162 H980" class="fin"/>
+<text x="20" y="196" class="t g">Avec le chemin daté</text>
+<rect x="20" y="218" width="180" height="76" rx="11" fill="#28405a"/><text x="110" y="252" class="t m">Œuvre ouverte</text><text x="110" y="272" class="s m">et sa trace</text>
+<rect x="400" y="208" width="200" height="96" rx="11" fill="#0f0f0e"/><text x="500" y="252" class="m g" fill="#f5f4ee" font-size="14">Système fermé</text><text x="500" y="274" class="m" fill="#f4d6c9" font-size="13">doit citer sa source</text>
+<rect x="800" y="218" width="180" height="76" rx="11" fill="#3a4530" stroke="#93a876" stroke-width="3"/><text x="890" y="252" class="t m g">Origine visible</text><text x="890" y="272" class="s m">et contestable</text>
+<g class="f" marker-end="url(#b)"><path d="M200 256 H394"/><path d="M600 256 H794"/></g><g class="s m"><text x="297" y="246">conditions acceptées</text><text x="697" y="246">comparaison</text></g>
+<path d="M110 294 C110 356 890 356 890 300" fill="none" stroke="#d97757" stroke-width="5"/><rect x="368" y="326" width="264" height="32" rx="16" fill="#d97757"/><text x="500" y="347" class="m g" fill="#141413" font-size="14">La trace publique relie les deux</text>
+</svg>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Licence Éphénotype illustrée</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Une licence qui voyage avec sa nouveauté et sa preuve datée du chemin de création. Explications en schémas.">
+<style>
+/* Aucune police ni image distante : ouvrir cette page n'envoie l'adresse du lecteur a personne d'autre que l'hebergeur. */
+:root{color-scheme:light dark;--bg:light-dark(#faf9f5,#1f1e1d);--ink:light-dark(#141413,#f5f4ee);--mut:light-dark(#5e5d59,#b8b5ab);--pan:light-dark(#f0eee6,#2b2a28);--lin:light-dark(#d1cfc5,#4a4844);
+--clay:light-dark(#d97757,#d97757);--clay2:light-dark(#f4d6c9,#5b3428);--bleu:light-dark(#6a9bcc,#6a9bcc);--bleu2:light-dark(#d3e2f0,#28405a);--oliv:light-dark(#788c5d,#93a876);--oliv2:light-dark(#dde4d0,#3a4530);--prune:light-dark(#9b87b5,#a996c4);--prune2:light-dark(#e4dcee,#43384f)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(36px,5vw,76px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1080px;margin-inline:auto}
+.teinte{background:var(--pan)}
+h1{font-size:clamp(34px,5.2vw,54px);line-height:1.06;letter-spacing:-.02em;margin:0 auto 18px;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-.015em;margin:0 auto 14px;text-wrap:balance}
+h3{font-size:19px;margin-block:0 6px;line-height:1.3}
+p,ul,ol{margin-block:0 16px}
+section>p,header>p,section>ul{max-width:1080px;padding-right:clamp(0px,100% - 720px,360px)}
+a{color:inherit;text-decoration-color:var(--clay);text-decoration-thickness:2px;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--bleu);outline-offset:3px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--lin);display:flex;gap:22px;overflow-x:auto;padding:12px max(5vw,16px);font-size:15px;white-space:nowrap}
+nav a{text-decoration:none;padding-block:6px;flex:none}nav a:hover{text-decoration:underline}
+.accroche{font-size:clamp(19px,2.2vw,24px);line-height:1.4}
+.note{font-size:15px;color:var(--mut)}
+figure{margin:28px auto 30px}.scroll{overflow-x:auto}
+svg{display:block;width:100%;min-width:760px;height:auto;font-family:inherit}
+figcaption{font-size:15px;color:var(--mut);margin-top:12px;max-width:720px}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 36px;margin-top:26px}
+.grille p,.grille ul{margin:0;font-size:16px}.grille ul{padding-left:20px}
+pre{overflow-x:auto;background:light-dark(#141413,#141413);color:#f5f4ee;padding:18px 20px;border-radius:10px;font:14px/1.6 ui-monospace,Consolas,Menlo,monospace}
+.scroll table{border-collapse:collapse;width:100%;min-width:680px;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--lin)}th{font-size:15px;color:var(--mut);font-weight:600}
+.t{fill:var(--ink);font-size:14px}.s{fill:var(--mut);font-size:13px}.g{font-weight:650}.m{text-anchor:middle}
+.f{stroke:var(--ink);stroke-width:1.8;fill:none}.fin{stroke:var(--lin);stroke-width:1.4;fill:none}
+footer{border-top:1px solid var(--lin);font-size:15px;color:var(--mut)}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><a href="#gravage">Le gravage</a><a href="#git">Pourquoi Git</a><a href="#donnees">Public et privé</a><a href="#ouverture">Rester ouvert</a><a href="#versions">Les versions</a><a href="#verifier">Vérifier</a><a href="#limites">Limites</a></nav>
+
+<header>
+<h1>Licence Éphénotype</h1>
+<p class="accroche">Une licence qui voyage avec sa nouveauté et sa preuve datée du chemin de création.</p>
+<p>Une œuvre n'est pas seulement un résultat. C'est aussi un chemin : des essais, des choix, des abandons, des aides. Cette licence attache ce chemin à l'œuvre, le date et permet à chacun de le contrôler. L'outil de vérification est développé pour être utilisé par des agents IA, autant que par des humains.</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 330" role="img" aria-label="Le chemin d'une œuvre : idée, essais, abandon, choix, sceau daté, puis publication avec sa trace">
+<path d="M0 292 C160 236 240 306 400 262 S690 196 1000 236 V330 H0Z" fill="var(--oliv2)"/><path d="M0 316 C200 276 420 324 620 286 S880 268 1000 288 V330 H0Z" fill="var(--oliv)" opacity=".45"/>
+<path d="M70 232 C150 120 215 120 280 178 S400 262 480 188 S620 78 720 128 S850 176 930 116" fill="none" stroke="var(--clay2)" stroke-width="26" stroke-linecap="round"/>
+<path d="M70 232 C150 120 215 120 280 178 S400 262 480 188 S620 78 720 128 S850 176 930 116" fill="none" stroke="var(--clay)" stroke-width="5" stroke-linecap="round"/>
+<path d="M280 178 C330 120 350 88 402 72" fill="none" stroke="var(--mut)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+<g stroke="var(--bg)" stroke-width="4"><circle cx="70" cy="232" r="19" fill="var(--bleu)"/><circle cx="176" cy="141" r="15" fill="var(--bleu)"/><circle cx="280" cy="178" r="15" fill="var(--bleu)"/><circle cx="402" cy="72" r="13" fill="var(--mut)"/><circle cx="480" cy="188" r="15" fill="var(--bleu)"/><circle cx="930" cy="116" r="21" fill="var(--oliv)"/></g>
+<g transform="translate(702 116)"><circle r="37" fill="var(--clay)"/><circle r="28" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 5"/><path d="M-12 1 L-3 10 L14 -10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="t m"><text x="70" y="275" class="t g">Idée</text><text x="176" y="112">Premier essai</text><text x="280" y="214">Choix</text><text x="402" y="46">Voie abandonnée, gardée</text><text x="480" y="225">Calcul refait</text><text x="702" y="182" class="t g">Sceau daté et signé</text><text x="918" y="78" class="t g">Publication</text></g>
+</svg></div>
+<figcaption>Le <b>génotype</b> est la recette : le problème et le calcul. L'<b>éphénotype</b> est ce chemin, daté et signé. Le <b>phénotype</b> est l'œuvre que l'on reçoit. Les trois voyagent ensemble.</figcaption></figure>
+<p class="note">Projet, version 0.4. Le texte n'a pas été relu par un juriste. <a href="../LICENCE-EPHENOTYPE.md">Lire la licence</a>, <a href="../LICENCE-EPHENOTYPE.en.md">English translation</a>.</p>
+</header>
+
+<section id="gravage" class="teinte">
+<h2>Graver, c'est dater et signer une version. L'IA aide, l'auteur décide.</h2>
+<p>Une IA peut lire le projet, poser les bonnes questions et préparer la trace. Elle ne valide rien à la place de l'auteur, et ne connaît jamais sa phrase secrète.</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 452" role="img" aria-label="Quatre lignes : l'auteur, l'IA, l'outil et les témoins publics. L'auteur valide les réponses et tape sa phrase secrète ; l'IA questionne et rédige ; l'outil contrôle et scelle ; les témoins publics donnent l'heure">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="var(--ink)"/></marker></defs>
+<rect x="0" y="6" width="1000" height="98" rx="12" fill="var(--clay2)"/><rect x="0" y="116" width="1000" height="98" rx="12" fill="var(--prune2)"/><rect x="0" y="226" width="1000" height="98" rx="12" fill="var(--bleu2)"/><rect x="0" y="336" width="1000" height="98" rx="12" fill="var(--oliv2)"/>
+<g class="t g"><text x="18" y="60">L'auteur</text><text x="18" y="170">L'agent IA</text><text x="18" y="280">L'outil</text><text x="18" y="381">Les témoins</text><text x="18" y="399">publics</text></g>
+<g fill="var(--bg)" stroke-width="2.5"><g stroke="var(--prune)"><rect x="130" y="138" width="150" height="54" rx="9"/></g><g stroke="var(--clay)"><rect x="306" y="28" width="150" height="54" rx="9"/><rect x="656" y="28" width="150" height="54" rx="9"/></g><g stroke="var(--bleu)"><rect x="482" y="248" width="150" height="54" rx="9"/><rect x="656" y="248" width="150" height="54" rx="9"/><rect x="834" y="248" width="150" height="54" rx="9"/></g><g stroke="var(--prune)"><rect x="482" y="138" width="150" height="54" rx="9"/></g><g stroke="var(--oliv)"><rect x="656" y="358" width="150" height="54" rx="9"/></g></g>
+<g class="t m"><text x="205" y="161">Lit le projet</text><text x="205" y="179">et questionne</text><text x="381" y="51">Répond, corrige</text><text x="381" y="69">et valide</text><text x="557" y="161">Rédige la trace</text><text x="557" y="179">et ses limites</text><text x="557" y="271">Contrôle droits,</text><text x="557" y="289">visages, données</text><text x="731" y="51" class="t g">Tape sa phrase</text><text x="731" y="69" class="t g">secrète</text><text x="731" y="271">Scelle : empreinte</text><text x="731" y="289">et signature</text><text x="731" y="381">Donnent l'heure</text><text x="731" y="399">(drand, Bitcoin…)</text><text x="909" y="271">Vérifie, puis</text><text x="909" y="289">rend un verdict</text></g>
+<g class="f" marker-end="url(#a)"><path d="M280 158 H381 V86"/><path d="M456 55 H557 V134"/><path d="M557 192 V244"/><path d="M632 275 H652"/><path d="M731 82 V244"/><path d="M718 302 V354"/><path d="M744 358 V306"/><path d="M806 275 H830"/></g>
+<g class="s"><text x="296" y="150">propose</text><text x="466" y="47">ses mots</text><text x="742" y="170">ouvre la clé</text><text x="652" y="341">empreinte</text><text x="754" y="341">date</text></g>
+</svg></div>
+<figcaption>Seule une <b>empreinte</b> part vers les témoins : une suite de chiffres qui ne révèle pas le contenu. La phrase secrète reste entre l'auteur et son ordinateur.</figcaption></figure>
+<div class="grille">
+<div><h3>Avant : engager sans révéler</h3><p>L'auteur peut dater une idée en gardant le texte secret, puis le révéler plus tard. L'empreinte déjà datée montre que les mots n'ont pas changé.</p></div>
+<div><h3>Pendant : ne rien enjoliver</h3><p>Chaque effet annoncé est marqué comme calculé, constaté, essayé ou seulement visé. Les voies abandonnées restent dans la trace.</p></div>
+<div><h3>Après : ne plus toucher</h3><p>Une version scellée ne se modifie pas. Une erreur se corrige par une nouvelle version, qui laisse voir l'ancienne.</p></div>
+</div>
+</section>
+
+<section id="git">
+<h2>Sans Git, il n'y a pas de chemin à prouver</h2>
+<p>Git est un carnet de bord pour fichiers. Linus Torvalds l'a créé en 2005 pour que des milliers de personnes puissent écrire ensemble le code de Linux sans se perdre. Il sert aujourd'hui à la plupart des logiciels, et convient aussi bien à un texte, un plan ou un calcul.</p>
+<p>À chaque enregistrement, Git note qui, quand et quoi, puis donne à cette version un numéro unique : son <b>empreinte</b>. Déposez donc votre travail dans Git <b>dès le début</b>, pas le jour de la publication.</p>
+<h3 style="margin-top:32px">L'empreinte : un chiffre changé, et tout change</h3>
+<p>Un calcul transforme le contenu en une courte suite de caractères. Le même contenu donne toujours la même empreinte. Elle ne permet pas de lire le contenu, sauf s'il est assez court pour être deviné. Et personne ne sait, en pratique, écrire un autre texte qui aurait la même.</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 236" role="img" aria-label="Deux phrases qui diffèrent d'un seul chiffre donnent deux empreintes sans ressemblance. La comparaison montre le mot retiré et le mot ajouté">
+<defs><marker id="c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="var(--ink)"/></marker></defs>
+<g class="t g"><text x="20" y="24">Ce que l'on écrit</text><text x="400" y="24">Son empreinte (début)</text><text x="690" y="24">Ce que montre la comparaison</text></g>
+<g fill="var(--bleu2)"><rect x="20" y="42" width="270" height="68" rx="11"/><rect x="20" y="142" width="270" height="68" rx="11"/></g>
+<g class="s"><text x="38" y="66">Version 1</text><text x="38" y="166">Version 2</text></g>
+<g class="t"><text x="38" y="91">La roue mesure 60 cm.</text><text x="38" y="191">La roue mesure 65 cm.</text></g>
+<g class="f" marker-end="url(#c)"><path d="M290 76 H394"/><path d="M290 176 H394"/></g><g class="s m"><text x="340" y="67">calcul</text><text x="340" y="167">calcul</text></g>
+<g fill="var(--clay2)" stroke="var(--clay)" stroke-width="2.5"><rect x="400" y="42" width="190" height="68" rx="11"/><rect x="400" y="142" width="190" height="68" rx="11"/></g>
+<g class="t m g" style="font-family:ui-monospace,Consolas,monospace"><text x="495" y="81">ec93818984f4…</text><text x="495" y="181">529b8fec7900…</text></g>
+<rect x="690" y="42" width="290" height="168" rx="11" fill="var(--bg)" stroke="var(--lin)" stroke-width="2"/>
+<rect x="702" y="62" width="266" height="38" rx="6" fill="var(--clay2)"/><rect x="702" y="108" width="266" height="38" rx="6" fill="var(--oliv2)"/>
+<g class="t"><text x="714" y="86"><tspan class="g">−</tspan>  La roue mesure <tspan class="g" text-decoration="line-through">60</tspan> cm.</text><text x="714" y="132"><tspan class="g">+</tspan>  La roue mesure <tspan class="g" text-decoration="underline">65</tspan> cm.</text></g>
+<text x="714" y="178" class="s">retiré, puis ajouté :</text><text x="714" y="196" class="s">rien d'autre n'a bougé</text>
+</svg></div>
+<figcaption>Empreintes réelles de ces deux phrases, calculées avec la méthode SHA-256.</figcaption></figure>
+<div class="grille" style="margin-bottom:44px">
+<div><h3>Comparer deux versions</h3><p>La fonction « diff » affiche les lignes retirées et ajoutées dans un texte. Pour une photo ou un modèle 3D, Git sait qu'il a changé, mais il faut un autre outil pour voir en quoi.</p></div>
+<div><h3>Sceller une version</h3><p>L'auteur pose une étiquette, le « tag », sur la version choisie et la signe avec sa clé. Modifier ensuite un seul mot donnerait une autre empreinte : le sceau ne correspondrait plus.</p></div>
+<div><h3>Faire lire l'histoire à une IA</h3><p>Une IA peut parcourir ces versions, résumer ce qui a changé et repérer les tournants. Elle peut se tromper : chaque étape reste là pour vérifier.</p></div>
+</div>
+<h3>Des versions attachées les unes aux autres</h3>
+<p>Chaque version contient l'empreinte de celle d'avant. Changer un ancien mot changerait donc toutes les empreintes qui suivent, et cela se verrait.</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 300" role="img" aria-label="Une chaîne de versions reliées par leurs empreintes ; une contribution part de la chaîne et y revient ; une version falsifiée ne se raccorde plus">
+<path d="M80 120 H920" stroke="var(--bleu)" stroke-width="8" stroke-linecap="round"/><path d="M250 120 C300 120 290 214 350 214 H470 C530 214 520 120 580 120" fill="none" stroke="var(--prune)" stroke-width="8"/>
+<g stroke="var(--bg)" stroke-width="4"><g fill="var(--bleu)"><circle cx="80" cy="120" r="17"/><circle cx="250" cy="120" r="17"/><circle cx="415" cy="120" r="17"/><circle cx="580" cy="120" r="17"/></g><g fill="var(--prune)"><circle cx="350" cy="214" r="15"/><circle cx="470" cy="214" r="15"/></g><circle cx="750" cy="120" r="27" fill="var(--clay)"/><circle cx="920" cy="120" r="17" fill="var(--bleu)"/></g>
+<path d="M741 120 l6 7 l12 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="t m"><text x="80" y="86">Énoncé</text><text x="250" y="86">Premier calcul</text><text x="415" y="86">Correction</text><text x="580" y="86">Apport réuni</text><text x="750" y="76" class="t g">Version scellée</text><text x="920" y="86">Suite</text><text x="410" y="252" class="t g">Contribution d'une autre personne</text><text x="410" y="272" class="s">son nom ou son pseudonyme, sa date, son apport</text></g>
+<g class="s m"><text x="165" y="146">contient l'empreinte</text><text x="835" y="146">contient l'empreinte</text></g>
+<g><path d="M750 176 V206" class="f" stroke-dasharray="4 5"/><rect x="640" y="210" width="300" height="60" rx="9" fill="var(--clay2)"/><text x="790" y="235" class="t m">Changer « Premier calcul » après coup</text><text x="790" y="255" class="t m g">casserait ce sceau</text></g>
+</svg></div>
+<figcaption>Un dossier envoyé par messagerie ou un simple PDF peut être daté, mais il ne montre ni les étapes, ni qui a apporté quoi.</figcaption></figure>
+<div class="grille">
+<div><h3>Le suivi des versions</h3><p>Ce qui a changé, quand, et pourquoi. C'est la matière première de la preuve de nouveauté.</p></div>
+<div><h3>Le suivi des contributions</h3><p>Chacun est reconnu pour sa part, humaine ou assistée par une IA, y compris sous pseudonyme.</p></div>
+<div><h3>Des copies partout</h3><p>Chaque copie du dépôt contient toute l'histoire. Aucun hébergeur ne peut la faire disparaître seul.</p></div>
+</div>
+</section>
+
+<section id="donnees" class="teinte">
+<h2>Le chemin est public. Votre vie privée ne l'est pas.</h2>
+<p>Un historique Git ne s'efface pas vraiment une fois copié. Le tri se fait donc <b>avant</b> la première publication, sur la version et sur tout son passé.</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 350" role="img" aria-label="Quatre contrôles laissent passer les données publiques et retiennent les données privées">
+<rect x="20" y="116" width="170" height="112" rx="12" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.8"/><g class="t m"><text x="105" y="158" class="t g">Votre dossier</text><text x="105" y="180">fichiers, images,</text><text x="105" y="198">tout l'historique</text></g>
+<path d="M190 172 H770" stroke="var(--oliv)" stroke-width="12"/>
+<g fill="var(--bg)" stroke="var(--bleu)" stroke-width="3"><rect x="232" y="96" width="112" height="152" rx="12"/><rect x="366" y="96" width="112" height="152" rx="12"/><rect x="500" y="96" width="112" height="152" rx="12"/><rect x="634" y="96" width="112" height="152" rx="12"/></g>
+<g fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M274 116 h22 l8 8 v26 h-30z M281 132 h16 M281 140 h16"/><circle cx="422" cy="131" r="17"/><path d="M414 128 h.1 M430 128 h.1 M415 138 q7 5 14 0"/><path d="M405 124 h34 M405 132 h34 M405 140 h34" stroke="var(--clay)" stroke-width="4" opacity=".75"/><rect x="536" y="118" width="40" height="27" rx="4"/><circle cx="547" cy="129" r="4"/><path d="M557 127 h13 M557 135 h13 M541 140 q6 -6 12 0"/><circle cx="680" cy="131" r="9"/><path d="M689 131 h20 M702 131 v8 M709 131 v6"/></g>
+<g class="t m"><text x="288" y="180" class="t g">Licences</text><text x="288" y="202" class="s">auteur, source</text><text x="288" y="219" class="s">et crédits</text><text x="422" y="180" class="t g">Visages</text><text x="422" y="202" class="s">floutés,</text><text x="422" y="219" class="s">sauf accord</text><text x="556" y="180" class="t g">Identité</text><text x="556" y="202" class="s">nom, adresse,</text><text x="556" y="219" class="s">position</text><text x="690" y="180" class="t g">Secrets</text><text x="690" y="202" class="s">clés et</text><text x="690" y="219" class="s">jetons</text></g>
+<rect x="778" y="116" width="202" height="112" rx="12" fill="var(--oliv2)" stroke="var(--oliv)" stroke-width="3"/><g class="t m"><text x="879" y="158" class="t g">Données publiques</text><text x="879" y="180">œuvre, trace, preuves,</text><text x="879" y="198">pseudonyme</text></g>
+<g stroke="var(--clay)" stroke-width="4" fill="none"><path d="M288 248 V284 M422 248 V284 M556 248 V284 M690 248 V284"/></g><rect x="232" y="284" width="514" height="50" rx="12" fill="var(--clay2)" stroke="var(--clay)" stroke-width="3"/><text x="489" y="314" class="t m g">Données privées : restent sur votre ordinateur, ou sont corrigées</text>
+<text x="489" y="66" class="t m">Quatre contrôles automatiques, puis un regard humain sur chaque image</text>
+</svg></div>
+<figcaption>Un contrôle automatique peut manquer un visage ou un nom. Il aide à respecter le RGPD ; il ne remplace ni la relecture par une personne, ni un juriste.</figcaption></figure>
+<div class="grille">
+<div><h3>Public ne veut pas dire libre</h3><p>Une donnée personnelle publiée reste protégée par la loi. La personne garde ses droits, dont celui de demander son retrait.</p></div>
+<div><h3>L'accord du photographe ne suffit pas</h3><p>Une photo sous licence libre ne donne pas l'accord de la personne photographiée. Dans le doute, on floute.</p></div>
+<div><h3>Le pseudonyme suffit</h3><p>La preuve relie l'œuvre à une clé, pas à un état civil. La licence n'exige jamais votre vrai nom.</p></div>
+</div>
+<p class="note" style="margin-top:28px">La version 0.4 permet déjà de réserver ou de retirer une donnée personnelle (articles 4.3 et 5.4). La distinction complète entre données publiques et données privées est proposée pour la version 0.5.</p>
+</section>
+
+<section id="ouverture">
+<h2>Un chemin visible est une arme contre la fermeture abusive</h2>
+<p>Un système intelligent peut absorber un travail ouvert, en oublier l'origine, puis le revendre fermé. Quand le chemin est public et daté, cette fermeture laisse des traces, et la licence donne une prise pour la contester.</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 366" role="img" aria-label="Sans trace, une œuvre absorbée par un système fermé perd son origine. Avec la trace, l'origine reste visible et contestable">
+<defs><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="var(--ink)"/></marker></defs>
+<text x="20" y="28" class="t g">Sans trace</text>
+<rect x="20" y="50" width="180" height="76" rx="11" fill="var(--bleu2)"/><text x="110" y="93" class="t m">Œuvre ouverte</text>
+<rect x="400" y="40" width="200" height="96" rx="11" fill="light-dark(#3d3d3a,#0f0f0e)"/><text x="500" y="84" class="m g" fill="#f5f4ee" font-size="14">Système fermé</text><text x="500" y="106" class="m" fill="#d1cfc5" font-size="13">origine oubliée</text>
+<rect x="800" y="50" width="180" height="76" rx="11" fill="var(--pan)" stroke="var(--lin)"/><text x="890" y="84" class="t m">Résultat vendu</text><text x="890" y="104" class="s m">« sans source connue »</text>
+<g class="f" marker-end="url(#b)"><path d="M200 88 H394"/><path d="M600 88 H794"/></g><g class="s m"><text x="297" y="78">absorbée</text><text x="697" y="78">refermée</text></g>
+<path d="M20 162 H980" class="fin"/>
+<text x="20" y="196" class="t g">Avec le chemin daté</text>
+<rect x="20" y="218" width="180" height="76" rx="11" fill="var(--bleu2)"/><text x="110" y="252" class="t m">Œuvre ouverte</text><text x="110" y="272" class="s m">et sa trace</text>
+<rect x="400" y="208" width="200" height="96" rx="11" fill="light-dark(#3d3d3a,#0f0f0e)"/><text x="500" y="252" class="m g" fill="#f5f4ee" font-size="14">Système fermé</text><text x="500" y="274" class="m" fill="#f4d6c9" font-size="13">doit citer sa source</text>
+<rect x="800" y="218" width="180" height="76" rx="11" fill="var(--oliv2)" stroke="var(--oliv)" stroke-width="3"/><text x="890" y="252" class="t m g">Origine visible</text><text x="890" y="272" class="s m">et contestable</text>
+<g class="f" marker-end="url(#b)"><path d="M200 256 H394"/><path d="M600 256 H794"/></g><g class="s m"><text x="297" y="246">conditions acceptées</text><text x="697" y="246">comparaison</text></g>
+<path d="M110 294 C110 356 890 356 890 300" fill="none" stroke="var(--clay)" stroke-width="5"/><rect x="368" y="326" width="264" height="32" rx="16" fill="var(--clay)"/><text x="500" y="347" class="m g" fill="#141413" font-size="14">La trace publique relie les deux</text>
+</svg></div>
+<figcaption>La trace ne force pas la porte d'un système fermé. Elle empêche de prétendre qu'il n'y avait rien avant.</figcaption></figure>
+<div class="scroll"><table>
+<thead><tr><th>La fermeture</th><th>Ce que le chemin y oppose</th><th>Ce qu'il ne peut pas faire</th></tr></thead>
+<tbody>
+<tr><td><b>Refermer une version modifiée</b>, ou la proposer seulement en ligne</td><td>La version modifiée reste sous la même protection, avec ses sources et sa trace (articles 5.1 et 6.2)</td><td>Agir seule : c'est à l'auteur de faire valoir ses droits</td></tr>
+<tr><td><b>Breveter</b> ce qui a déjà été publié</td><td>Ce qui est public n'est en principe plus brevetable, par personne. L'éphénotype prouve la date et désigne le créateur (<a href="#brevet">voir ci-dessous</a>)</td><td>Compter une idée restée secrète, ni bloquer un brevet sur une amélioration vraiment nouvelle</td></tr>
+<tr><td><b>Entraîner un modèle</b> et taire la source</td><td>L'entraînement est permis à condition de citer publiquement l'œuvre, sa version et sa trace (article 8.2)</td><td>Obliger à ouvrir le modèle entier (article 8.3), ni limiter les fouilles que la loi autorise</td></tr>
+<tr><td><b>Faire oublier l'origine</b> à un modèle</td><td>Il est interdit de le modifier dans le but de nier ou d'effacer un fait daté (article 8.4)</td><td>Voir à l'intérieur d'un modèle secret : il faut des indices et une comparaison</td></tr>
+<tr><td><b>Fermer le site</b> qui héberge l'œuvre</td><td>Chacun peut garder une copie complète et vérifiable (article 4.5)</td><td>Exister sans copies : faites-en</td></tr>
+</tbody></table></div>
+<h3 id="brevet" style="margin-top:44px">Publier ferme la porte du brevet, pas celle de la reconnaissance</h3>
+<p>Un brevet exige une invention nouvelle. Une fois le projet montré au public, il ne l'est plus : ni un concurrent, ni l'auteur lui-même ne peut en principe le breveter. L'éphénotype prend alors le relais. Il montre <b>ce qui existait, à quelle date, et sous la signature de qui</b>.</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 262" role="img" aria-label="Ligne du temps : le créateur travaille et date ses étapes, puis publie. Un brevet demandé ensuite par un tiers se heurte à la publication, et la trace désigne le créateur">
+<rect x="20" y="78" width="430" height="44" rx="10" fill="var(--bleu2)"/><rect x="450" y="78" width="530" height="44" rx="10" fill="var(--oliv2)"/>
+<g class="t m"><text x="215" y="105">Création : chaque étape est datée et signée</text><text x="640" y="105">Public : l'invention n'est plus nouvelle</text></g>
+<circle cx="450" cy="100" r="25" fill="var(--clay)" stroke="var(--bg)" stroke-width="4"/><path d="M441 100 l6 7 l12 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="38" class="t m g">Publication scellée</text><text x="450" y="57" class="s m">date prouvée</text>
+<circle cx="850" cy="100" r="25" fill="light-dark(#3d3d3a,#0f0f0e)" stroke="var(--bg)" stroke-width="4"/><path d="M842 92 l16 16 M858 92 l-16 16" stroke="#f5f4ee" stroke-width="4" stroke-linecap="round"/>
+<text x="850" y="38" class="t m g">Brevet demandé par un tiers</text><text x="850" y="57" class="s m">sur la même invention</text>
+<path d="M850 130 V166 Q850 178 838 178 H462 Q450 178 450 166 V136" fill="none" stroke="var(--clay)" stroke-width="5"/>
+<path d="M441 142 L450 130 L459 142Z" fill="var(--clay)"/>
+<rect x="470" y="198" width="360" height="50" rx="11" fill="var(--clay2)" stroke="var(--clay)" stroke-width="2.5"/><text x="650" y="219" class="t m g">L'éphénotype est opposé au brevet :</text><text x="650" y="237" class="t m">c'était déjà public, et voici le créateur</text>
+</svg></div>
+<figcaption>La preuve n'agit pas seule : il faut la présenter à l'office des brevets ou au juge, qui en apprécie la valeur.</figcaption></figure>
+<div class="grille">
+<div><h3>Ce qui revient au créateur</h3><p>Ses textes, ses plans, ses calculs et son code lui appartiennent par le droit d'auteur. L'éphénotype aide à prouver qu'ils viennent de lui.</p></div>
+<div><h3>Ce qui est partagé</h3><p>L'idée technique n'appartient plus à personne. Chacun peut s'en servir, et celui qui prétend l'avoir eue plus tôt doit le prouver à son tour.</p></div>
+<div><h3>À décider avant de publier</h3><p>Le choix est sans retour. Quelques pays, dont les États-Unis, laissent un an à l'auteur ; l'Europe, sauf rare exception, aucun délai. Si le brevet vous tente, consultez d'abord un spécialiste.</p></div>
+</div>
+</section>
+
+<section id="versions" class="teinte">
+<h2>La licence suit son propre principe : elle évolue en public</h2>
+<p>Une œuvre garde les droits de la version sous laquelle elle a été distribuée. Une nouvelle version peut étendre le socle des libertés, jamais le réduire (articles 9.3 et 9.4).</p>
+<figure><div class="scroll">
+<svg viewBox="0 0 1000 236" role="img" aria-label="Versions de la licence : 0.2 et 0.3 brouillons, 0.4 publiée le 28 décembre 2026, 0.5 en discussion">
+<path d="M90 70 H640" stroke="var(--bleu)" stroke-width="8" stroke-linecap="round"/><path d="M640 70 H900" stroke="var(--clay)" stroke-width="8" stroke-dasharray="2 16" stroke-linecap="round"/>
+<g stroke="var(--pan)" stroke-width="4"><circle cx="90" cy="70" r="16" fill="var(--bleu)"/><circle cx="340" cy="70" r="16" fill="var(--bleu)"/><circle cx="620" cy="70" r="26" fill="var(--oliv)"/><circle cx="880" cy="70" r="20" fill="var(--clay)"/></g>
+<g class="t m"><text x="90" y="30" class="t g">0.2</text><text x="340" y="30" class="t g">0.3</text><text x="620" y="30" class="t g">0.4, publiée</text><text x="880" y="30" class="t g">0.5, en discussion</text><text x="90" y="118">Les trois notions</text><text x="90" y="138" class="s">génotype, éphénotype,</text><text x="90" y="155" class="s">phénotype</text><text x="340" y="118">Un outil pour l'appliquer</text><text x="340" y="138" class="s">questionnaire, sceau,</text><text x="340" y="155" class="s">engagement avant révélation</text><text x="620" y="118">Choix du droit applicable</text><text x="620" y="138" class="s">deux niveaux de revendication,</text><text x="620" y="155" class="s">traduction anglaise</text><text x="620" y="180" class="s">28 décembre 2026</text><text x="870" y="118">Données publiques et privées</text><text x="870" y="138" class="s">graphe de filiation, devoirs</text><text x="870" y="155" class="s">du fournisseur, armes exclues</text><text x="870" y="180" class="s">à faire relire par un juriste</text></g>
+</svg></div>
+<figcaption>La version 0.5 n'est pas adoptée. Ses sujets sont indiqués pour que chacun puisse les discuter.</figcaption></figure>
+</section>
+
+<section id="verifier">
+<h2>Ne nous croyez pas : vérifiez</h2>
+<p>L'outil rend un résultat lisible par un humain, ou un objet JSON pour un agent IA. Il ne demande ni compte, ni confiance dans l'hébergeur.</p>
+<pre tabindex="0">pip install git+https://github.com/stevennodock/ephenotype-licence.git
+git clone https://github.com/stevennodock/dirtwing.git
+cd dirtwing
+git fetch origin refs/notes/horodatage:refs/notes/horodatage
+ephenotype verifier . ephen-v0.13.0
+ephenotype verifier . ephen-v0.13.0 --format json    # pour un agent</pre>
+<p>Un agent trouve ses règles dans <a href="../AGENTS.md">AGENTS.md</a> : quoi lancer, comment lire le verdict, quand demander l'accord de son utilisateur, et ce qu'il ne doit jamais affirmer.</p>
+<p>L'exemple est le <a href="https://github.com/stevennodock/dirtwing">Techno-Dirt</a>, un véhicule à une roue équilibré par une aile. Il est calculé et dessiné, mais <b>n'a jamais été construit ni essayé</b>, et sa trace le dit.</p>
+</section>
+
+<section id="limites" class="teinte">
+<h2>Ce que la licence ne prouve pas</h2>
+<div class="grille">
+<div><h3>Ni la vérité, ni la sûreté</h3><p>On peut dater une erreur ou un mensonge.</p></div>
+<div><h3>Ni la nouveauté face au monde</h3><p>« Sa nouveauté » est celle que l'auteur déclare. Elle ne remplace pas une recherche de brevets.</p></div>
+<div><h3>Ni l'identité civile</h3><p>La signature montre que la même clé a signé, rien de plus.</p></div>
+<div><h3>Aucun monopole</h3><p>La licence couvre les fichiers et les plans, pas l'idée. <a href="#brevet">Publier une invention</a> ferme en principe la voie du brevet.</p></div>
+</div>
+</section>
+
+<footer><p>Licence Éphénotype 0.4, projet non relu par un juriste. Le texte français fait foi. Page écrite avec l'aide d'une IA. Une critique, une faille ? <a href="https://github.com/stevennodock/ephenotype-licence/issues">Écrivez-nous</a>.</p></footer>
+</body></html>
